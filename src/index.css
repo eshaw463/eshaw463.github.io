@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    background-color: #000000;
+
+    background-image: url('/wired_ourple.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+    color: white;
+    font-family: Verdana, sans-serif;
+}
+
+h1 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+p a {
+    color: #11ff31;
+}

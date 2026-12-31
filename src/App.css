@@ -1,0 +1,55 @@
+/* Sidebar */
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+
+    width: 240px;
+    height: 100vh;
+
+    background: linear-gradient(
+        270deg,
+        #000000 0%,
+        #020313 100%
+    );
+
+    border-right: 2px solid #03163f;
+
+    display: flex;
+    flex-direction: column;
+
+    padding-top: 20px;
+    box-sizing: border-box;
+}
+
+/* Sidebar links */
+.sidebar a {
+    color: #ffffff;
+    text-decoration: none;
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+
+    padding: 14px 20px;
+    margin: 4px 12px;
+
+    border-radius: 10px;
+}
+
+/* Hover effect */
+.sidebar a:hover {
+    background-color: #173a6f;
+    color: rgb(0, 0, 0);
+}
+
+/* Currently selected page */
+.sidebar a.active {
+    background-color: #173a6f;
+    color: white;
+}
+
+/* Page content */
+.content {
+    margin-left: 240px;
+    padding: 30px;
+}
